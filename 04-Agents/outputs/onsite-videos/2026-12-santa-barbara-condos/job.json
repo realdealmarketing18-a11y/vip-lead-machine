@@ -1,22 +1,73 @@
 {
-  "title": "Santa Barbara condominiums: masking to finished side",
+  "title": "Santa Barbara condominiums: same-color repaint, masking to second coat",
   "location": "Santa Barbara condominiums",
   "output": "onsite-santa-barbara-9x16.mp4",
-
   "shots": [
-    { "clip": "IMG_4762.mp4", "start": 3.5, "dur": 3.0, "step": "",   "label": "Exterior repaint", "caption": "From masking to the <g>finished side.</g>" },
-    { "clip": "IMG_4750.mp4", "start": 0.0, "dur": 3.0, "step": "01", "label": "Masking",   "caption": "Doors wrapped in <g>paper and tape.</g>" },
-    { "clip": "IMG_4761.mp4", "start": 4.5, "dur": 3.0, "step": "01", "label": "Masking",   "caption": "Every window <g>sealed in plastic.</g>" },
-    { "clip": "IMG_4753.mp4", "start": 10.0, "dur": 2.8, "step": "02", "label": "Set-up",   "caption": "Ladders set. <g>Walkway coned off.</g>" },
-    { "clip": "IMG_4754.mp4", "start": 2.0, "dur": 3.4, "step": "03", "label": "Spraying",  "caption": "Professional <g>airless spray.</g>" },
-    { "founder": true, "dur": 4.2, "eyebrow": "Fabian Real · Founder", "caption": "Preparation is the finish. <g>Nothing gets sprayed until it’s protected.</g>" },
-    { "clip": "IMG_4762.mp4", "start": 13.0, "dur": 4.0, "step": "04", "label": "Finished",  "caption": "The <g>finished side.</g>" },
-    { "clip": "IMG_4760.mp4", "start": 0.5, "dur": 3.2, "step": "04", "label": "Finished",  "caption": "Clean lines. <g>Even coverage.</g>" }
+    {
+      "clip": "IMG_4762.mp4",
+      "start": 3.5,
+      "dur": 3.0,
+      "step": "",
+      "label": "Exterior repaint",
+      "caption": "Same color, <g>repainted the right way.</g>"
+    },
+    {
+      "clip": "IMG_4750.mp4",
+      "start": 0.0,
+      "dur": 3.0,
+      "step": "01",
+      "label": "Masking",
+      "caption": "Doors wrapped in <g>paper and tape.</g>"
+    },
+    {
+      "clip": "IMG_4762.mp4",
+      "start": 29.3,
+      "dur": 2.8,
+      "step": "01",
+      "label": "Masking",
+      "caption": "Every window <g>sealed by hand.</g>"
+    },
+    {
+      "clip": "IMG_4761.mp4",
+      "start": 4.5,
+      "dur": 3.0,
+      "step": "01",
+      "label": "Masking",
+      "caption": "Nothing left exposed <g>before we spray.</g>"
+    },
+    {
+      "clip": "IMG_4754.mp4",
+      "start": 2.0,
+      "dur": 3.6,
+      "step": "02",
+      "label": "Primer + color",
+      "caption": "Primer first. Then color, <g>sprayed and back-rolled.</g>"
+    },
+    {
+      "founder": true,
+      "dur": 4.4,
+      "eyebrow": "Fabian Real · Founder",
+      "caption": "Same color still gets <g>primer and two full coats.</g>"
+    },
+    {
+      "clip": "IMG_4762.mp4",
+      "start": 13.0,
+      "dur": 4.0,
+      "step": "03",
+      "label": "Second coat",
+      "caption": "Then a <g>second full coat.</g>"
+    },
+    {
+      "clip": "IMG_4760.mp4",
+      "start": 0.5,
+      "dur": 3.2,
+      "step": "",
+      "label": "Santa Barbara",
+      "caption": "Masking to second coat. <g>Done once, done right.</g>"
+    }
   ],
-
   "founderPhoto": "fabian.png",
   "founderCropX": 0.5,
-
   "end": {
     "dur": 5.0,
     "eyebrow": "Fabian Real · Founder",
